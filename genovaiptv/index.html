@@ -794,22 +794,6 @@
       text-transform: uppercase;
     }
 
-    .status-pill-progress {
-      display: inline-flex;
-      align-items: center;
-      gap: 7px;
-      padding: 5px 12px;
-      border-radius: var(--radius-full);
-      background: rgba(201, 151, 58, 0.16);
-      border: 1px solid rgba(201, 151, 58, 0.42);
-      color: var(--genova-amber-500);
-      font-family: var(--font-mono);
-      font-size: 0.72rem;
-      font-weight: 600;
-      letter-spacing: 0.04em;
-      text-transform: uppercase;
-    }
-
     .status-pill-soon {
       display: inline-flex;
       align-items: center;
@@ -839,10 +823,48 @@
     }
 
     .platform-row .status-pill-live,
-    .platform-row .status-pill-progress,
     .platform-row .status-pill-soon {
       flex-shrink: 0;
       white-space: nowrap;
+    }
+
+    .downloader-code {
+      display: inline-flex;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 6px 14px;
+      margin-top: 14px;
+      padding: 12px 18px;
+      border-radius: var(--radius-lg);
+      background: rgba(76, 141, 246, 0.14);
+      border: 1px solid rgba(76, 141, 246, 0.42);
+    }
+
+    .downloader-code-label {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--genova-content-secondary);
+    }
+
+    .downloader-code-value {
+      font-family: var(--font-mono);
+      font-size: 2rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      line-height: 1;
+      color: var(--genova-paper-0);
+    }
+
+    .platform-row-link {
+      display: block;
+      width: fit-content;
+      margin-top: 10px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--genova-azure-500);
     }
 
     /* Compact 4-Step Rollout Timeline */
@@ -1324,6 +1346,10 @@
 
     @media (max-width: 640px) {
       .container, .header-inner { padding: 0 16px; }
+      .platform-row { flex-wrap: wrap; padding: 18px 16px; }
+      .platform-row-body { flex-basis: calc(100% - 66px); }
+      .platform-row .status-pill-live,
+      .platform-row .status-pill-soon { margin-left: 66px; }
       .header-cta { display: none; }
       .features-grid,
       .rollout-timeline {
@@ -1414,7 +1440,7 @@
         <div class="hero-header">
           <div class="signal-eyebrow">
             <span class="signal-dot" aria-hidden="true"></span>
-            <span data-i18n="hero.badge">Available now on Android &amp; Android TV · Zero Ads</span>
+            <span data-i18n="hero.badge">Available now on Android, Android TV &amp; Fire TV · Zero Ads</span>
           </div>
           <h1 class="hero-title">
             <span data-i18n="hero.title.prefix">The IPTV player</span>
@@ -1500,7 +1526,7 @@
       <div class="container">
         <div class="section-head">
           <p class="section-kicker" data-i18n="platforms.kicker">Where to watch</p>
-          <h2 class="section-title" data-i18n="platforms.title">Available now on Android &amp; Android TV</h2>
+          <h2 class="section-title" data-i18n="platforms.title">Available now on Android, Android TV &amp; Fire TV</h2>
           <p class="section-sub" data-i18n="platforms.subtitle">
             One unified Google Play subscription covers your Android phones, tablets, and living-room TVs.
           </p>
@@ -1526,9 +1552,17 @@
             </div>
             <div class="platform-row-body">
               <h3 class="platform-row-title" data-i18n="platforms.firetv.title">Fire TV</h3>
-              <p class="platform-row-desc" data-i18n="platforms.firetv.desc">Fire TV Stick and Fire TV, with the same remote-friendly interface.</p>
+              <p class="platform-row-desc" data-i18n="platforms.firetv.desc">Install it with the Downloader app: enter this code on your Fire TV.</p>
+              <p class="downloader-code">
+                <span class="downloader-code-label" data-i18n="platforms.firetv.code">Downloader code</span>
+                <span class="downloader-code-value">6859529</span>
+              </p>
+              <a class="platform-row-link" href="download/" data-i18n="platforms.firetv.link">TV and phone APKs</a>
             </div>
-            <span class="status-pill-progress" data-i18n="platforms.status.progress">In development</span>
+            <span class="status-pill-live">
+              <span class="signal-dot" aria-hidden="true"></span>
+              <span data-i18n="platforms.status.live">Available</span>
+            </span>
           </li>
           <li class="platform-row">
             <div class="platform-icon-box" aria-hidden="true">
@@ -1828,7 +1862,7 @@
         'nav.releases': 'Releases',
         'nav.download': 'Download APK',
         'nav.cta': 'Get it on Google Play',
-        'hero.badge': 'Available now on Android & Android TV · Zero Ads',
+        'hero.badge': 'Available now on Android, Android TV & Fire TV · Zero Ads',
         'hero.title.prefix': 'The IPTV player',
         'hero.title.accent': 'for the sources you already have.',
         'hero.subtitle': 'Genova is a media player only: bring your own M3U/M3U8 playlists or compatible streaming services. Enjoy a fast offline-first catalog, a clear live guide and Continue Watching, built for the living room and adapted to phone, tablet and Android TV.',
@@ -1869,15 +1903,16 @@
         'stage.alt.tv.series': 'Genova IPTV Series detail and episode resume on Android TV 1080p',
         'stage.alt.tv.search': 'Genova IPTV Universal search screen on Android TV 1080p',
         'platforms.kicker': 'Where to watch',
-        'platforms.title': 'Available now on Android & Android TV',
+        'platforms.title': 'Available now on Android, Android TV & Fire TV',
         'platforms.subtitle': 'One unified Google Play subscription covers your Android phones, tablets, and living-room TVs.',
         'platforms.status.live': 'Available',
         'platforms.android.title': 'Android & Android TV',
         'platforms.android.desc': 'Phones, tablets and TVs, with Picture-in-Picture, Watch Next and full remote control.',
-        'platforms.status.progress': 'In development',
         'platforms.status.coming': 'Coming',
         'platforms.firetv.title': 'Fire TV',
-        'platforms.firetv.desc': 'Fire TV Stick and Fire TV, with the same remote-friendly interface.',
+        'platforms.firetv.desc': 'Install it with the Downloader app: enter this code on your Fire TV.',
+        'platforms.firetv.code': 'Downloader code',
+        'platforms.firetv.link': 'TV and phone APKs',
         'platforms.apple.title': 'iOS and tvOS',
         'platforms.apple.desc': 'iPhone, iPad and Apple TV.',
         'platforms.desktop.title': 'Desktop',
@@ -1958,7 +1993,7 @@
         'nav.releases': 'Versions',
         'nav.download': 'Télécharger l\'APK',
         'nav.cta': 'Télécharger sur Google Play',
-        'hero.badge': 'Disponible sur Android & Android TV · Sans publicité',
+        'hero.badge': 'Disponible sur Android, Android TV & Fire TV · Sans publicité',
         'hero.title.prefix': 'Le lecteur IPTV',
         'hero.title.accent': 'pour les sources que vous avez déjà.',
         'hero.subtitle': 'Genova est uniquement un lecteur multimédia : apportez vos playlists M3U/M3U8 ou services de streaming compatibles. Profitez d’un catalogue local instantané, d’un guide des programmes clair et de la reprise de lecture, pensés pour le salon et adaptés au téléphone, à la tablette et à Android TV.',
@@ -1999,15 +2034,16 @@
         'stage.alt.tv.series': 'Fiche série et reprise d’épisode dans Genova IPTV sur Android TV 1080p',
         'stage.alt.tv.search': 'Écran de recherche universelle Genova IPTV sur Android TV 1080p',
         'platforms.kicker': 'Où regarder',
-        'platforms.title': 'Disponible dès maintenant sur Android et Android TV',
+        'platforms.title': 'Disponible dès maintenant sur Android, Android TV et Fire TV',
         'platforms.subtitle': 'Un seul abonnement Google Play couvre vos téléphones Android, tablettes et téléviseurs.',
         'platforms.status.live': 'Disponible',
         'platforms.android.title': 'Android et Android TV',
         'platforms.android.desc': 'Téléphones, tablettes et téléviseurs, avec Picture-in-Picture, Watch Next et commande complète à la télécommande.',
-        'platforms.status.progress': 'En développement',
         'platforms.status.coming': 'À venir',
         'platforms.firetv.title': 'Fire TV',
-        'platforms.firetv.desc': 'Fire TV Stick et Fire TV, avec la même interface pensée pour la télécommande.',
+        'platforms.firetv.desc': 'Installez-le avec l’app Downloader : saisissez ce code sur votre Fire TV.',
+        'platforms.firetv.code': 'Code Downloader',
+        'platforms.firetv.link': 'APK pour TV et téléphone',
         'platforms.apple.title': 'iOS et tvOS',
         'platforms.apple.desc': 'iPhone, iPad et Apple TV.',
         'platforms.desktop.title': 'Ordinateur',
