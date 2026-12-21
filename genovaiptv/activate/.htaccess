@@ -1,0 +1,6 @@
+<IfModule mod_headers.c>
+  Header always set Content-Security-Policy "default-src 'none'; script-src 'sha256-w2/iQ+oC4hrpRcgqeDNVRqDx9CGCJIoAE+dUO8v/0H8='; style-src 'sha256-nIuqi+xzW5gDZ6S6XsPuKMbYEMl+XeJSZOVHzLADEJc='; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
+  Header always set Referrer-Policy "no-referrer"
+  Header always set Cache-Control "no-store"
+  Header always set X-Content-Type-Options "nosniff"
+</IfModule>
