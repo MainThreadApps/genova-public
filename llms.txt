@@ -16,6 +16,9 @@
 ## Key Pages
 
 - [Genova IPTV Platform Hub & Overview](https://mainthreadapps.com/genovaiptv/): Product overview, interactive Phone/Tablet/TV showcase, platform availability hub, pricing, and FAQ (available in English and French).
+- [Guide: add an M3U playlist](https://mainthreadapps.com/genovaiptv/guides/add-m3u-playlist/): Step by step setup of an M3U/M3U8 playlist.
+- [Guide: add an Xtream Codes account](https://mainthreadapps.com/genovaiptv/guides/add-xtream-codes/): Step by step setup of an Xtream Codes server login.
+- [Version française](https://mainthreadapps.com/genovaiptv/fr/): French overview page.
 - [Release Notes](https://mainthreadapps.com/genovaiptv/releases/): Full changelog and version history.
 - [Privacy Policy](https://mainthreadapps.com/genovaiptv/privacy-policy/): Details on local-only credential storage and pseudonymous diagnostics.
 - [Terms of Service](https://mainthreadapps.com/genovaiptv/terms-of-service/): Terms of use and subscription details.
