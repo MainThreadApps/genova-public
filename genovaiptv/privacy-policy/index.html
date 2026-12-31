@@ -31,7 +31,7 @@
 <h2>1. Information We Collect</h2>
 <h3>1.1 Information Stored on Your Device</h3>
 <ul>
-<li><strong>IPTV Source Information</strong>: Xtream Codes credentials and M3U/M3U8 playlist URLs you add are stored locally on your device. Your Xtream password and your playlist address are encrypted; on Android, you can turn this encryption off in the settings. Your user name, server and guide addresses, and the channel list downloaded from your source, whose stream addresses can contain your credentials, are not encrypted. None of this is ever transmitted to us.</li>
+<li><strong>IPTV Source Information</strong>: Xtream Codes credentials and M3U/M3U8 playlist URLs you add are stored locally on your device. Your Xtream password and your playlist address are encrypted; on Android, you can turn this encryption off in the settings. Your user name, server and guide addresses, and the channel list downloaded from your source, whose stream addresses can contain your credentials, are not encrypted. We do not set out to collect this data, but the Android app can send some of it to our analytics provider in error reports and diagnostic logs. Versions before 1.0.1 could send addresses that include your credentials (the reports we have identified date from June to October 2026). We have asked our analytics provider to delete the reports we identified that contain credentials. Some reports containing server addresses without credentials are still stored until they expire (see section 5). From version 1.0.1, the app also masks credentials in addresses, and server addresses, in unexpected crash reports. Your user name can still appear when your provider refuses the login, and diagnostic logs can contain the name you gave your source and the words you search for.</li>
 <li><strong>Preferences &amp; Settings</strong>: Your app preferences, theme selections, playback settings, favorites and watch progress are stored locally.</li>
 </ul>
 <h3>1.2 Information Collected Automatically</h3>
@@ -48,7 +48,7 @@
 <h3>1.3 Information We Do NOT Collect</h3>
 <ul>
 <li><strong>Streaming Content</strong>: We do not collect, store, or monitor the content you stream through Genova IPTV.</li>
-<li><strong>IPTV Service Credentials and URLs</strong>: We never receive them. They are stored on your device, and can be part of your device's own backups (see section 3).</li>
+<li><strong>IPTV Service Credentials and URLs</strong>: We do not set out to collect them (see section 1.1 for what error reports and logs can contain). They are stored on your device, and can be part of your device's own backups (see section 3).</li>
 <li><strong>Account Data</strong>: Genova has no account system, and the app does not ask for your name, e-mail address or phone number. Only the web payment page asks for an e-mail address (see section 1.2).</li>
 <li><strong>Advertising</strong>: Genova contains no advertising and does not use your data for advertising or sale.</li>
 </ul>
@@ -102,7 +102,7 @@
 </table>
 <hr />
 <h2>3. Data Storage on Your Device</h2>
-<p>Your IPTV sources, playlists, favorites and settings are stored <strong>locally on your device</strong>. We have no access to them, and you can remove a source at any time by deleting it in the app.</p>
+<p>Your IPTV sources, playlists, favorites and settings are stored <strong>locally on your device</strong>. We do not set out to collect them (see section 1.1 for what error reports and logs can contain), and you can remove a source at any time by deleting it in the app.</p>
 <p>Uninstalling the app does not always erase everything:</p>
 <ul>
 <li>On iPhone, iPad and Apple TV, the system keychain can keep your saved sources, including passwords and playlist addresses. A backup of your device (iCloud or computer) can also include the app's data, such as your user name, server address, favorites and settings.</li>
@@ -125,7 +125,7 @@
 <p>Our analytics, crash and performance data is hosted by PostHog in the European Union. RevenueCat stores subscription data in the United States, under the European Commission's Standard Contractual Clauses. If a provider processes data outside the European Economic Area, the transfer relies on appropriate safeguards, such as the European Commission's Standard Contractual Clauses or an adequacy decision.</p>
 <hr />
 <h2>5. Retention</h2>
-<p>Analytics, crash and performance data are kept for <strong>30 days at most</strong>, then deleted. Purchases and subscription service data are kept for as long as they are needed to check your access and restore your purchases, or until you ask us to delete them, unless the law requires us to keep them. Data stored on your device is kept until you delete it or uninstall the app, except what keychains and device backups keep (see section 3). E-mails you send us are kept for the time needed to answer you.</p>
+<p>Usage analytics, crash and error reports and performance data are kept by our analytics provider for <strong>one year</strong>, then deleted in a monthly purge, so some can remain up to about two months longer. Diagnostic logs are kept for <strong>14 days</strong>. Deleted data can remain in the provider's backups for about two weeks. Purchases and subscription service data are kept for as long as they are needed to check your access and restore your purchases, or until you ask us to delete them, unless the law requires us to keep them. Data stored on your device is kept until you delete it or uninstall the app, except what keychains and device backups keep (see section 3). E-mails you send us are kept for the time needed to answer you.</p>
 <hr />
 <h2>6. Data Security</h2>
 <p>We implement security measures appropriate to the data we handle:</p>
